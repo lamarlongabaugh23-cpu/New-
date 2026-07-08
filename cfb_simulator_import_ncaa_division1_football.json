@@ -1,0 +1,4034 @@
+{
+  "conferences": [
+    {
+      "name": "ACC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 89.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Boston College",
+          "mascot": "Eagles",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 77.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "BOST",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Boston+College+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "California",
+          "mascot": "Golden Bears",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 76.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "CALI",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=California+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Clemson",
+          "mascot": "Tigers",
+          "primary": "245,102,0",
+          "secondary": "82,45,128",
+          "tertiary": "255,255,255",
+          "prestige": 91.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "CLEM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Clemson+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Duke",
+          "mascot": "Blue Devils",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 73.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "DUKE",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Duke+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Florida State",
+          "mascot": "Seminoles",
+          "primary": "120,47,64",
+          "secondary": "206,184,136",
+          "tertiary": "255,255,255",
+          "prestige": 91.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "FLOR",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Florida+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Georgia Tech",
+          "mascot": "Yellow Jackets",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 79.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GEOR",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Georgia+Tech+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Louisville",
+          "mascot": "Cardinals",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 86.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "LOUI",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Louisville+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Miami",
+          "mascot": "Hurricanes",
+          "primary": "244,115,33",
+          "secondary": "0,80,48",
+          "tertiary": "255,255,255",
+          "prestige": 88.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MIAM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Miami+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "NC State",
+          "mascot": "Wolfpack",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 76.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NCST",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=NC+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Carolina",
+          "mascot": "Tar Heels",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 85.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NORT",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Carolina+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Pittsburgh",
+          "mascot": "Panthers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 72.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "PITT",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Pittsburgh+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "SMU",
+          "mascot": "Mustangs",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 81.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "SMU",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=SMU+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Stanford",
+          "mascot": "Cardinal",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 78.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "STAN",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Stanford+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Syracuse",
+          "mascot": "Orange",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 75.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "SYRA",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Syracuse+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Virginia",
+          "mascot": "Cavaliers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 80.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "VIRG",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Virginia+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Virginia Tech",
+          "mascot": "Hokies",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 84.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "VIR2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Virginia+Tech+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Wake Forest",
+          "mascot": "Demon Deacons",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 78.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WAKE",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Wake+Forest+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=ACC+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "American Athletic Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 62.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Army",
+          "mascot": "Black Knights",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 69.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "ARMY",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Army+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Charlotte",
+          "mascot": "49ers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 62.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CHAR",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Charlotte+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "East Carolina",
+          "mascot": "Pirates",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 72.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "EAST",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=East+Carolina+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "FAU",
+          "mascot": "Owls",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 72.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "FAU",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=FAU+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Memphis",
+          "mascot": "Tigers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 67.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "MEMP",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Memphis+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Navy",
+          "mascot": "Midshipmen",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 68.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NAVY",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Navy+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Texas",
+          "mascot": "Mean Green",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 66.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NOR2",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Texas+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Rice",
+          "mascot": "Owls",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 62.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "RICE",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Rice+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "South Florida",
+          "mascot": "Bulls",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 74.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "SOUT",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=South+Florida+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Temple",
+          "mascot": "Owls",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 71.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "TEMP",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Temple+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Tulane",
+          "mascot": "Green Wave",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 76.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TULA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Tulane+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Tulsa",
+          "mascot": "Golden Hurricane",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 70.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "TULS",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Tulsa+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UAB",
+          "mascot": "Blazers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 64.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "UAB",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UAB+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UTSA",
+          "mascot": "Roadrunners",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 72.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "UTSA",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UTSA+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Army",
+          "teamB": "Navy",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=American+Athletic+Conference+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Big 12",
+      "requiredConferenceGames": 9,
+      "conferencePrestige": 95.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Arizona",
+          "mascot": "Wildcats",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 80.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ARIZ",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Arizona+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Arizona State",
+          "mascot": "Sun Devils",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 82.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "ARI2",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Arizona+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Baylor",
+          "mascot": "Bears",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "BAYL",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Baylor+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "BYU",
+          "mascot": "Cougars",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 74.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BYU",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=BYU+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Cincinnati",
+          "mascot": "Bearcats",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 78.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CINC",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Cincinnati+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Colorado",
+          "mascot": "Buffaloes",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 72.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "COLO",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Colorado+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Houston",
+          "mascot": "Cougars",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 82.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "HOUS",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Houston+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Iowa State",
+          "mascot": "Cyclones",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 81.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IOWA",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Iowa+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Kansas",
+          "mascot": "Jayhawks",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 78.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "KANS",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Kansas+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Kansas State",
+          "mascot": "Wildcats",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KAN2",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Kansas+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Oklahoma State",
+          "mascot": "Cowboys",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 88.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "OKLA",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Oklahoma+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "TCU Horned",
+          "mascot": "Frogs",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 73.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "TCUH",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=TCU+Horned+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Texas Tech",
+          "mascot": "Red Raiders",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 74.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "TEXA",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+Tech+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UCF",
+          "mascot": "Knights",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 74.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UCF",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UCF+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Utah",
+          "mascot": "Utes",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 84.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "UTAH",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Utah+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "West Virginia",
+          "mascot": "Mountaineers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "WEST",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=West+Virginia+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "BYU",
+          "teamB": "Utah",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Big+12+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Big Ten",
+      "requiredConferenceGames": 9,
+      "conferencePrestige": 86.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Illinois",
+          "mascot": "Fighting Illini",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 73.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ILLI",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Illinois+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Indiana",
+          "mascot": "Hoosiers",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 76.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "INDI",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Indiana+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Iowa",
+          "mascot": "Hawkeyes",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 89.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "IOW2",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Iowa+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Maryland",
+          "mascot": "Terrapins",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 79.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "MARY",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Maryland+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Michigan",
+          "mascot": "Wolverines",
+          "primary": "0,39,76",
+          "secondary": "255,203,5",
+          "tertiary": "255,255,255",
+          "prestige": 95.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MICH",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Michigan+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Michigan State",
+          "mascot": "Spartans",
+          "primary": "24,69,59",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 84.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MIC2",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Michigan+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Minnesota",
+          "mascot": "Golden Gophers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 76.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "MINN",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Minnesota+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Nebraska",
+          "mascot": "Cornhuskers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 87.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NEBR",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Nebraska+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Northwestern",
+          "mascot": "Wildcats",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 75.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "NOR3",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Northwestern+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Ohio State",
+          "mascot": "Buckeyes",
+          "primary": "187,0,0",
+          "secondary": "102,102,102",
+          "tertiary": "255,255,255",
+          "prestige": 94.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "OHIO",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Ohio+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Oregon",
+          "mascot": "Ducks",
+          "primary": "18,71,52",
+          "secondary": "254,225,35",
+          "tertiary": "255,255,255",
+          "prestige": 92.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "OREG",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Oregon+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Penn State",
+          "mascot": "Nittany Lions",
+          "primary": "4,30,66",
+          "secondary": "255,255,255",
+          "tertiary": "120,120,120",
+          "prestige": 98.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "PENN",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Penn+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Purdue",
+          "mascot": "Boilermakers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 72.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "PURD",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Purdue+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Rutgers",
+          "mascot": "Scarlet Knights",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 75.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "RUTG",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Rutgers+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UCLA",
+          "mascot": "Bruins",
+          "primary": "45,104,196",
+          "secondary": "255,209,0",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "UCLA",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UCLA+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "USC",
+          "mascot": "Trojans",
+          "primary": "153,27,30",
+          "secondary": "255,204,0",
+          "tertiary": "255,255,255",
+          "prestige": 97.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "USC",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=USC+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Washington",
+          "mascot": "Huskies",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 89.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WASH",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Washington+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Wisconsin",
+          "mascot": "Badgers",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 87.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WISC",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Wisconsin+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Michigan",
+          "teamB": "Ohio State",
+          "mutual": true
+        },
+        {
+          "teamA": "USC",
+          "teamB": "UCLA",
+          "mutual": true
+        },
+        {
+          "teamA": "Oregon",
+          "teamB": "Washington",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Big+Ten+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Conference USA",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 74.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Delaware",
+          "mascot": "Blue Hens",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 75.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "DELA",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Delaware+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "FIU",
+          "mascot": "Panthers",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 74.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "FIU",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=FIU+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Jacksonville State",
+          "mascot": "Gamecocks",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 73.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "JACK",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Jacksonville+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Kennesaw State",
+          "mascot": "Owls",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 67.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KENN",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Kennesaw+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Liberty",
+          "mascot": "Flames",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 71.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LIBE",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Liberty+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Louisiana Tech",
+          "mascot": "Bulldogs",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "LOU2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Louisiana+Tech+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Middle Tennessee",
+          "mascot": "Blue Raiders",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 69.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "MIDD",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Middle+Tennessee+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Missouri State",
+          "mascot": "Bears",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 71.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MISS",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Missouri+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "New Mexico State",
+          "mascot": "Aggies",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 68.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "NEWM",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=New+Mexico+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Sam Houston",
+          "mascot": "Bearkats",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 74.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SAMH",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Sam+Houston+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UTEP",
+          "mascot": "Miners",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 69.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UTEP",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UTEP+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Western Kentucky",
+          "mascot": "Hilltoppers",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 65.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WES2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Western+Kentucky+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Conference+USA+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "MAC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 64.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Akron",
+          "mascot": "Zips",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 69.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "AKRO",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Akron+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Ball State",
+          "mascot": "Cardinals",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BALL",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Ball+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Bowling Green",
+          "mascot": "Falcons",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 76.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BOWL",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Bowling+Green+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Buffalo",
+          "mascot": "Bulls",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 75.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BUFF",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Buffalo+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Central Michigan",
+          "mascot": "Chippewas",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 64.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "CENT",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Central+Michigan+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Eastern Michigan",
+          "mascot": "Eagles",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 71.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "EAS2",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Eastern+Michigan+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Kent State",
+          "mascot": "Golden Flashes",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 67.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "KENT",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Kent+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Miami (OH)",
+          "mascot": "RedHawks",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 66.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "MIA2",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Miami+(OH)+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Northern Illinois",
+          "mascot": "Huskies",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 74.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NOR4",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Northern+Illinois+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Ohio",
+          "mascot": "Bobcats",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 70.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OHI2",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Ohio+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Toledo",
+          "mascot": "Rockets",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 67.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TOLE",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Toledo+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UMass",
+          "mascot": "Minutemen",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 73.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UMAS",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UMass+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Western Michigan",
+          "mascot": "Broncos",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 62.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "WES3",
+          "region": "Midwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Western+Michigan+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=MAC+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Mountain West",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 72.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Air Force",
+          "mascot": "Falcons",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 69.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "AIRF",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Air+Force+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Hawaii",
+          "mascot": "Rainbow Warriors",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 62.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "HAWA",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Hawaii+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Nevada",
+          "mascot": "Wolf Pack",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 67.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "NEVA",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Nevada+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "New Mexico",
+          "mascot": "Lobos",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 62.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NEW2",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=New+Mexico+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "San Jose State",
+          "mascot": "Spartans",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 66.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "SANJ",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=San+Jose+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UNLV",
+          "mascot": "Rebels",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 62.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "UNLV",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UNLV+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Wyoming",
+          "mascot": "Cowboys",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 64.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "WYOM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Wyoming+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Mountain+West+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Pac-12",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 69.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Boise State",
+          "mascot": "Broncos",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 81.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BOIS",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Boise+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Colorado State",
+          "mascot": "Rams",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 72.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "COL2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Colorado+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Fresno State",
+          "mascot": "Bulldogs",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 64.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "FRES",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Fresno+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Oregon State",
+          "mascot": "Beavers",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 72.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "ORE2",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Oregon+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "San Diego State",
+          "mascot": "Aztecs",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 67.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "SAND",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=San+Diego+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Texas State",
+          "mascot": "Bobcats",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 71.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TEX2",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Utah State",
+          "mascot": "Aggies",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 75.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "UTA2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Utah+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Washington State",
+          "mascot": "Cougars",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 64.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WAS2",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Washington+State+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Pac-12+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "SEC",
+      "requiredConferenceGames": 9,
+      "conferencePrestige": 86.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Alabama",
+          "mascot": "Crimson Tide",
+          "primary": "158,27,50",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 95.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "ALAB",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Alabama+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Arkansas",
+          "mascot": "Razorbacks",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 89.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ARKA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Arkansas+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Auburn",
+          "mascot": "Tigers",
+          "primary": "12,35,64",
+          "secondary": "232,119,34",
+          "tertiary": "255,255,255",
+          "prestige": 83.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "AUBU",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Auburn+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Florida",
+          "mascot": "Gators",
+          "primary": "0,33,165",
+          "secondary": "250,70,22",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "FLO2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Florida+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Georgia",
+          "mascot": "Bulldogs",
+          "primary": "186,12,47",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 92.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GEO2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Georgia+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Kentucky",
+          "mascot": "Wildcats",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 72.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KEN2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Kentucky+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "LSU",
+          "mascot": "Tigers",
+          "primary": "70,29,124",
+          "secondary": "253,208,35",
+          "tertiary": "255,255,255",
+          "prestige": 98.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "LSU",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=LSU+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Mississippi State",
+          "mascot": "Bulldogs",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 82.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "MIS2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Mississippi+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Missouri",
+          "mascot": "Tigers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 75.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "MIS3",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Missouri+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Oklahoma",
+          "mascot": "Sooners",
+          "primary": "132,22,23",
+          "secondary": "248,242,222",
+          "tertiary": "0,0,0",
+          "prestige": 92.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "OKL2",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Oklahoma+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Ole Miss",
+          "mascot": "Rebels",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OLEM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Ole+Miss+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "South Carolina",
+          "mascot": "Gamecocks",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 86.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "SOU2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=South+Carolina+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Tennessee",
+          "mascot": "Volunteers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 89.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "TENN",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Tennessee+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Texas",
+          "mascot": "Longhorns",
+          "primary": "191,87,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 92.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "TEX3",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Texas A&M",
+          "mascot": "Aggies",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TEX4",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+A&M+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Vanderbilt",
+          "mascot": "Commodores",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 72.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "VAND",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Vanderbilt+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Alabama",
+          "teamB": "Auburn",
+          "mutual": true
+        },
+        {
+          "teamA": "Texas",
+          "teamB": "Oklahoma",
+          "mutual": true
+        },
+        {
+          "teamA": "Florida",
+          "teamB": "Georgia",
+          "mutual": true
+        },
+        {
+          "teamA": "Ole Miss",
+          "teamB": "Mississippi State",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=SEC+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Sun Belt",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 73.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Appalachian State",
+          "mascot": "Mountaineers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 76.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "APPA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Appalachian+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Arkansas State",
+          "mascot": "Red Wolves",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 69.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "ARK2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Arkansas+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Coastal Carolina",
+          "mascot": "Chanticleers",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 72.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "COAS",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Coastal+Carolina+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Georgia Southern",
+          "mascot": "Eagles",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 73.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GEO3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Georgia+Southern+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Georgia State",
+          "mascot": "Panthers",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 68.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GEO4",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Georgia+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "James Madison",
+          "mascot": "Dukes",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 65.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "JAME",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=James+Madison+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Louisiana",
+          "mascot": "Ragin' Cajuns",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 74.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "LOU3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Louisiana+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Louisiana-Monroe",
+          "mascot": "Warhawks",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 74.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "LOU4",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Louisiana-Monroe+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Marshall",
+          "mascot": "Thundering Herd",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 71.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "MARS",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Marshall+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Old Dominion",
+          "mascot": "Monarchs",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 64.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "OLDD",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Old+Dominion+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "South Alabama",
+          "mascot": "Jaguars",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 66.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "SOU3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=South+Alabama+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Southern Miss",
+          "mascot": "Golden Eagles",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 65.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "SOU4",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Southern+Miss+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Troy",
+          "mascot": "Trojans",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 66.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TROY",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Troy+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Sun+Belt+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Big Sky",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 65.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Cal Poly",
+          "mascot": "Mustangs",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 61.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CALP",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Cal+Poly+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Eastern Washington",
+          "mascot": "Eagles",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 51.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "EAS3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Eastern+Washington+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Idaho",
+          "mascot": "Vandals",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 53.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IDAH",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Idaho+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Idaho State",
+          "mascot": "Bengals",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 66.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IDA2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Idaho+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Montana",
+          "mascot": "Grizzlies",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 61.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "MONT",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Montana+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Montana State",
+          "mascot": "Bobcats",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 52.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "MON2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Montana+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Northern Arizona",
+          "mascot": "Lumberjacks",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 59.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NOR5",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Northern+Arizona+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Northern Colorado",
+          "mascot": "Bears",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 65.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NOR6",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Northern+Colorado+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Portland State",
+          "mascot": "Vikings",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 66.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "PORT",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Portland+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Sacramento State",
+          "mascot": "Hornets",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 57.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "SACR",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Sacramento+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UC Davis",
+          "mascot": "Aggies",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 54.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UCDA",
+          "region": "West",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UC+Davis+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Weber State",
+          "mascot": "Wildcats",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 66.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "WEBE",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Weber+State+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Montana",
+          "teamB": "Montana State",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Big+Sky+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Big South-OVC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 61.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Charleston Southern",
+          "mascot": "Buccaneers",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 66.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "CHA2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Charleston+Southern+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Eastern Illinois",
+          "mascot": "Panthers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 62.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "EAS4",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Eastern+Illinois+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Gardner-Webb Runnin'",
+          "mascot": "Bulldogs",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 50.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "GARD",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Gardner-Webb+Runnin'+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Lindenwood",
+          "mascot": "Lions",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 59.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "LIND",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Lindenwood+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Southeast Missouri",
+          "mascot": "Redhawks",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 63.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "SOU5",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Southeast+Missouri+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Tennessee State",
+          "mascot": "Tigers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 58.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "TEN2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Tennessee+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Tennessee Tech",
+          "mascot": "Golden Eagles",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 54.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "TEN3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Tennessee+Tech+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UT Martin",
+          "mascot": "Skyhawks",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 56.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "UTMA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UT+Martin+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Western Illinois",
+          "mascot": "Leathernecks",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 54.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WES4",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Western+Illinois+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Big+South-OVC+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "CAA Football",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 67.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Albany",
+          "mascot": "Great Danes",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 57.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "ALBA",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Albany+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Bryant",
+          "mascot": "Bulldogs",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BRYA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Bryant+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Campbell",
+          "mascot": "Fighting Camels",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 59.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "CAMP",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Campbell+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Elon",
+          "mascot": "Phoenix",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 59.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "ELON",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Elon+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Hampton",
+          "mascot": "Pirates",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 61.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "HAMP",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Hampton+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Maine",
+          "mascot": "Black Bears",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 68.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "MAIN",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Maine+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Monmouth",
+          "mascot": "Hawks",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 58.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MONM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Monmouth+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "New Hampshire",
+          "mascot": "Wildcats",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 50.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "NEWH",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=New+Hampshire+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Carolina A&T",
+          "mascot": "Aggies",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 67.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "NOR7",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Carolina+A&T+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Rhode Island",
+          "mascot": "Rams",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 51.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "RHOD",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Rhode+Island+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Richmond",
+          "mascot": "Spiders",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 59.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "RICH",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Richmond+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Stony Brook",
+          "mascot": "Seawolves",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 51.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "STON",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Stony+Brook+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Towson",
+          "mascot": "Tigers",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 55.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TOWS",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Towson+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Villanova",
+          "mascot": "Wildcats",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 62.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "VILL",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Villanova+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "William & Mary",
+          "mascot": "Tribe",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 53.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "WILL",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=William+&+Mary+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=CAA+Football+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Ivy League",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 69.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Brown",
+          "mascot": "Bears",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 58.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "BROW",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Brown+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Columbia",
+          "mascot": "Lions",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 60.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "COLU",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Columbia+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Cornell",
+          "mascot": "Big Red",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 56.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CORN",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Cornell+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Dartmouth",
+          "mascot": "Big Green",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 53.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "DART",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Dartmouth+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Harvard",
+          "mascot": "Crimson",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 64.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "HARV",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Harvard+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Penn",
+          "mascot": "Quakers",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 61.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "PEN2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Penn+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Princeton",
+          "mascot": "Tigers",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 65.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "PRIN",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Princeton+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Yale",
+          "mascot": "Bulldogs",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 67.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "YALE",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Yale+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Harvard",
+          "teamB": "Yale",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Ivy+League+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "MEAC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 62.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Delaware State",
+          "mascot": "Hornets",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 61.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "DEL2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Delaware+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Howard",
+          "mascot": "Bison",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 59.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "HOWA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Howard+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Morgan State",
+          "mascot": "Bears",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 64.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "MORG",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Morgan+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Norfolk State",
+          "mascot": "Spartans",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 53.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "NORF",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Norfolk+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Carolina Central",
+          "mascot": "Eagles",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 62.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "NOR8",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Carolina+Central+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "South Carolina State",
+          "mascot": "Bulldogs",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 63.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "SOU6",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=South+Carolina+State+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=MEAC+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Missouri Valley Football Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 69.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Illinois State",
+          "mascot": "Redbirds",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 60.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ILL2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Illinois+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Indiana State",
+          "mascot": "Sycamores",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 62.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IND2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Indiana+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Murray State",
+          "mascot": "Racers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 57.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "MURR",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Murray+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Dakota Fighting",
+          "mascot": "Hawks",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 58.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "NOR9",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Dakota+Fighting+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Dakota State",
+          "mascot": "Bison",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 59.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NOR1",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Dakota+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Northern Iowa",
+          "mascot": "Panthers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 62.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "NOR1",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Northern+Iowa+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "South Dakota",
+          "mascot": "Coyotes",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 58.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "SOU7",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=South+Dakota+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "South Dakota State",
+          "mascot": "Jackrabbits",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 66.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SOU8",
+          "region": "Plains",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=South+Dakota+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Southern Illinois",
+          "mascot": "Salukis",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 63.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SOU9",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Southern+Illinois+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Youngstown State",
+          "mascot": "Penguins",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 57.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "YOUN",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Youngstown+State+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "North Dakota State",
+          "teamB": "South Dakota State",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Missouri+Valley+Football+Conference+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Northeast Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 69.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Central Connecticut",
+          "mascot": "Blue Devils",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 52.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "CEN2",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Central+Connecticut+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Duquesne",
+          "mascot": "Dukes",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 57.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "DUQU",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Duquesne+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "LIU",
+          "mascot": "Sharks",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 54.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "LIU",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=LIU+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Mercyhurst",
+          "mascot": "Lakers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 60.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "MERC",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Mercyhurst+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Robert Morris",
+          "mascot": "Colonials",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 63.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ROBE",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Robert+Morris+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Saint Francis",
+          "mascot": "Red Flash",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 59.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-3",
+          "abbreviation": "SAIN",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Saint+Francis+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Stonehill",
+          "mascot": "Skyhawks",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 66.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "STO2",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Stonehill+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Wagner",
+          "mascot": "Seahawks",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 63.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "WAGN",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Wagner+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Northeast+Conference+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Patriot League",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 58.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Bucknell",
+          "mascot": "Bison",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 59.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "BUCK",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Bucknell+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Colgate",
+          "mascot": "Raiders",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 64.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "COLG",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Colgate+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Fordham",
+          "mascot": "Rams",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 52.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "FORD",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Fordham+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Georgetown",
+          "mascot": "Hoyas",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 51.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "GEO5",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Georgetown+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Holy Cross",
+          "mascot": "Crusaders",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 61.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "HOLY",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Holy+Cross+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Lafayette",
+          "mascot": "Leopards",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 51.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LAFA",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Lafayette+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Lehigh",
+          "mascot": "Mountain Hawks",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 51.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "LEHI",
+          "region": "Northeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Lehigh+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Patriot+League+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Pioneer Football League",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 57.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Butler",
+          "mascot": "Bulldogs",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 55.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "BUTL",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Butler+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Davidson",
+          "mascot": "Wildcats",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 66.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "DAVI",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Davidson+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Dayton",
+          "mascot": "Flyers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 59.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "DAYT",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Dayton+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Drake",
+          "mascot": "Bulldogs",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 68.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "DRAK",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Drake+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Marist Red",
+          "mascot": "Foxes",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 60.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "MARI",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Marist+Red+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Morehead State",
+          "mascot": "Eagles",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 50.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MORE",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Morehead+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Presbyterian Blue",
+          "mascot": "Hose",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 59.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "PRES",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Presbyterian+Blue+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "San Diego",
+          "mascot": "Toreros",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "SAN2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=San+Diego+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "St. Thomas",
+          "mascot": "Tommies",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 52.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "STTH",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=St.+Thomas+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Stetson",
+          "mascot": "Hatters",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 65.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "STET",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Stetson+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Valparaiso",
+          "mascot": "Beacons",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 52.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "VALP",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Valparaiso+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Pioneer+Football+League+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Southern Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 65.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Chattanooga",
+          "mascot": "Mocs",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 51.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "CHAT",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Chattanooga+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "The Citadel",
+          "mascot": "Bulldogs",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 59.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "THEC",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=The+Citadel+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "East Tennessee State",
+          "mascot": "Buccaneers",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 60.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "EAS5",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=East+Tennessee+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Furman",
+          "mascot": "Paladins",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 56.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "FURM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Furman+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Mercer",
+          "mascot": "Bears",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 55.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MER2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Mercer+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Samford",
+          "mascot": "Bulldogs",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 51.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "SAMF",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Samford+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "VMI",
+          "mascot": "Keydets",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 63.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "VMI",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=VMI+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Western Carolina",
+          "mascot": "Catamounts",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 57.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WES5",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Western+Carolina+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Wofford",
+          "mascot": "Terriers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 59.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WOFF",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Wofford+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Southern+Conference+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Southland Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 65.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Houston Christian",
+          "mascot": "Huskies",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 63.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "HOU2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Houston+Christian+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Incarnate Word",
+          "mascot": "Cardinals",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 61.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "INCA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Incarnate+Word+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Lamar",
+          "mascot": "Cardinals",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 65.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LAMA",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Lamar+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "McNeese",
+          "mascot": "Cowboys",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 66.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "MCNE",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=McNeese+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Nicholls",
+          "mascot": "Colonels",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 59.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "3-4",
+          "abbreviation": "NICH",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Nicholls+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Northwestern State",
+          "mascot": "Demons",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 65.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NOR1",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Northwestern+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Southeastern Louisiana",
+          "mascot": "Lions",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 62.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "SOU1",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Southeastern+Louisiana+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Stephen F. Austin",
+          "mascot": "Lumberjacks",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 50.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "STEP",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Stephen+F.+Austin+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Texas A&M-Commerce",
+          "mascot": "Lions",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 52.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-3",
+          "abbreviation": "TEX5",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+A&M-Commerce+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=Southland+Conference+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "SWAC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 67.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Alabama A&M",
+          "mascot": "Bulldogs",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 53.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-3",
+          "abbreviation": "ALA2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Alabama+A&M+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Alabama State",
+          "mascot": "Hornets",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 67.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "ALA3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Alabama+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Alcorn State",
+          "mascot": "Braves",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 61.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "ALCO",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Alcorn+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Bethune-Cookman",
+          "mascot": "Wildcats",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 51.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "BETH",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Bethune-Cookman+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Florida A&M",
+          "mascot": "Rattlers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 68.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "FLO3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Florida+A&M+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Grambling State",
+          "mascot": "Tigers",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 56.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GRAM",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Grambling+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Jackson State",
+          "mascot": "Tigers",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "JAC2",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Jackson+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Mississippi Valley State",
+          "mascot": "Delta Devils",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 66.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MIS4",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Mississippi+Valley+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Prairie View A&M",
+          "mascot": "Panthers",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 65.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-3",
+          "abbreviation": "PRAI",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Prairie+View+A&M+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Southern",
+          "mascot": "Jaguars",
+          "primary": "0,80,120",
+          "secondary": "255,255,255",
+          "tertiary": "255,165,0",
+          "prestige": 53.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "SOU1",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Southern+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Texas Southern",
+          "mascot": "Tigers",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 54.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "TEX6",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+Southern+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "UAPB",
+          "mascot": "Golden Lions",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 58.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-4",
+          "abbreviation": "UAPB",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=UAPB+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [
+        {
+          "teamA": "Jackson State",
+          "teamB": "Southern",
+          "mutual": true
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=SWAC+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "United Athletic Conference",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 64.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Abilene Christian",
+          "mascot": "Wildcats",
+          "primary": "75,0,130",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 57.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ABIL",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Abilene+Christian+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Austin Peay",
+          "mascot": "Governors",
+          "primary": "0,51,102",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 62.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-3",
+          "abbreviation": "AUST",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Austin+Peay+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Central Arkansas",
+          "mascot": "Bears",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 62.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "CEN3",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Central+Arkansas+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Eastern Kentucky",
+          "mascot": "Colonels",
+          "primary": "0,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "180,0,0",
+          "prestige": 61.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "EAS6",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Eastern+Kentucky+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "North Alabama",
+          "mascot": "Lions",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 58.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NOR1",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=North+Alabama+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Southern Utah",
+          "mascot": "Thunderbirds",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 54.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "SOU1",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Southern+Utah+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Tarleton State",
+          "mascot": "Texans",
+          "primary": "12,35,64",
+          "secondary": "255,255,255",
+          "tertiary": "221,85,12",
+          "prestige": 64.0,
+          "offenseScheme": "option",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TARL",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Tarleton+State+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "Utah Tech",
+          "mascot": "Trailblazers",
+          "primary": "128,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "192,192,192",
+          "prestige": 58.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "UTA3",
+          "region": "Southwest",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=Utah+Tech+athletics+logo&title=Special:MediaSearch&type=image"
+        },
+        {
+          "name": "West Georgia",
+          "mascot": "Wolves",
+          "primary": "0,100,0",
+          "secondary": "255,255,255",
+          "tertiary": "255,215,0",
+          "prestige": 67.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "WES6",
+          "region": "Southeast",
+          "logoURL": "https://commons.wikimedia.org/w/index.php?search=West+Georgia+athletics+logo&title=Special:MediaSearch&type=image"
+        }
+      ],
+      "protectedPairs": [],
+      "conferenceLogoURL": "https://commons.wikimedia.org/w/index.php?search=United+Athletic+Conference+athletics+conference+logo&title=Special:MediaSearch&type=image"
+    }
+  ],
+  "independents": [
+    {
+      "name": "Notre Dame",
+      "mascot": "Fighting Irish",
+      "primary": "12,35,64",
+      "secondary": "201,151,0",
+      "tertiary": "255,255,255",
+      "prestige": 96.0,
+      "offenseScheme": "pro",
+      "defenseScheme": "4-2-5",
+      "abbreviation": "NOTR",
+      "region": "Midwest",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Notre+Dame+athletics+logo&title=Special:MediaSearch&type=image",
+      "tier": "Independent"
+    },
+    {
+      "name": "UConn",
+      "mascot": "Huskies",
+      "primary": "0,51,102",
+      "secondary": "255,255,255",
+      "tertiary": "0,0,0",
+      "prestige": 68.0,
+      "offenseScheme": "option",
+      "defenseScheme": "3-4",
+      "abbreviation": "UCON",
+      "region": "Northeast",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=UConn+athletics+logo&title=Special:MediaSearch&type=image",
+      "tier": "Independent"
+    },
+    {
+      "name": "Sacred Heart",
+      "mascot": "Pioneers",
+      "primary": "12,35,64",
+      "secondary": "255,255,255",
+      "tertiary": "221,85,12",
+      "prestige": 64.0,
+      "offenseScheme": "pro",
+      "defenseScheme": "4-3",
+      "abbreviation": "SAC2",
+      "region": "Northeast",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Sacred+Heart+athletics+logo&title=Special:MediaSearch&type=image",
+      "tier": "Independent"
+    }
+  ],
+  "bowls": [
+    {
+      "name": "LA Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=LA+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Celebration Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Celebration+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "New Orleans Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=New+Orleans+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Cure Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Cure+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Myrtle Beach Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Myrtle+Beach+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Frisco Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Frisco+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Boca Raton Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Boca+Raton+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Gasparilla Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Gasparilla+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Potato Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Potato+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Hawaii Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Hawaii+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "GameAbove Sports Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=GameAbove+Sports+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Rate Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Rate+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "68 Ventures Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=68+Ventures+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Armed Forces Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Armed+Forces+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Birmingham Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Birmingham+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Liberty Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Liberty+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Holiday Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Holiday+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Las Vegas Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Las+Vegas+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Fenway Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Fenway+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Pinstripe Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Pinstripe+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "New Mexico Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=New+Mexico+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Pop-Tarts Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Pop-Tarts+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Arizona Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Arizona+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Music City Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Music+City+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Sun Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Sun+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Alamo Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Alamo+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "ReliaQuest Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=ReliaQuest+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Citrus Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Citrus+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Texas Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Texas+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Gator Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Gator+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "First Responder Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=First+Responder+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Duke's Mayo Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Duke's+Mayo+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Independence Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Independence+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Military Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Military+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Camellia Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Camellia+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Bahamas Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Bahamas+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    }
+  ],
+  "ny6Bowls": [
+    {
+      "name": "Rose Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Rose+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Sugar Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Sugar+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Orange Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Orange+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Cotton Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Cotton+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Fiesta Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Fiesta+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    },
+    {
+      "name": "Peach Bowl",
+      "logoURL": "https://commons.wikimedia.org/w/index.php?search=Peach+Bowl+athletics+bowl+logo&title=Special:MediaSearch&type=image"
+    }
+  ],
+  "rivalries": [
+    {
+      "teamA": "Michigan",
+      "teamB": "Ohio State",
+      "mutual": true
+    },
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida",
+      "teamB": "Georgia",
+      "mutual": true
+    },
+    {
+      "teamA": "Army",
+      "teamB": "Navy",
+      "mutual": true
+    },
+    {
+      "teamA": "Ole Miss",
+      "teamB": "Mississippi State",
+      "mutual": true
+    },
+    {
+      "teamA": "BYU",
+      "teamB": "Utah",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Washington",
+      "mutual": true
+    },
+    {
+      "teamA": "Clemson",
+      "teamB": "South Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "Harvard",
+      "teamB": "Yale",
+      "mutual": true
+    },
+    {
+      "teamA": "North Dakota State",
+      "teamB": "South Dakota State",
+      "mutual": true
+    },
+    {
+      "teamA": "Montana",
+      "teamB": "Montana State",
+      "mutual": true
+    },
+    {
+      "teamA": "Jackson State",
+      "teamB": "Southern",
+      "mutual": true
+    }
+  ],
+  "protectedPairs": [
+    {
+      "teamA": "Michigan",
+      "teamB": "Ohio State",
+      "mutual": true
+    },
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida",
+      "teamB": "Georgia",
+      "mutual": true
+    },
+    {
+      "teamA": "Army",
+      "teamB": "Navy",
+      "mutual": true
+    },
+    {
+      "teamA": "Ole Miss",
+      "teamB": "Mississippi State",
+      "mutual": true
+    },
+    {
+      "teamA": "BYU",
+      "teamB": "Utah",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Washington",
+      "mutual": true
+    },
+    {
+      "teamA": "Clemson",
+      "teamB": "South Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "Harvard",
+      "teamB": "Yale",
+      "mutual": true
+    },
+    {
+      "teamA": "North Dakota State",
+      "teamB": "South Dakota State",
+      "mutual": true
+    },
+    {
+      "teamA": "Montana",
+      "teamB": "Montana State",
+      "mutual": true
+    },
+    {
+      "teamA": "Jackson State",
+      "teamB": "Southern",
+      "mutual": true
+    }
+  ]
+}
